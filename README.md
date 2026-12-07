@@ -65,6 +65,7 @@ loan-default-risk-analysis/
 │   ├── generate_charts.py                   # Matplotlib/Seaborn visualization pipeline
 │   ├── load_to_mysql.py                     # MySQL 8.0 schema initializer & bulk loader
 │   └── verify_sql_queries.py                # Local SQLite dry-run test of analytical SQL queries
+├── app.py                                   # Interactive Streamlit risk analytics dashboard
 ├── .env.example
 ├── .gitignore
 ├── requirements.txt
@@ -117,12 +118,17 @@ The MySQL schema ([`sql/01_schema.sql`](sql/01_schema.sql)) models the cleaned d
    python src/generate_charts.py
    ```
 
-3. **Verify analytical SQL queries locally (zero-config SQLite dry run)**:
+3. **Launch the interactive Streamlit dashboard**:
+   ```bash
+   streamlit run app.py
+   ```
+
+4. **Verify analytical SQL queries locally (zero-config SQLite dry run)**:
    ```bash
    python src/verify_sql_queries.py
    ```
 
-4. **Load into MySQL 8.0 and run the SQL analysis**:
+5. **Load into MySQL 8.0 and run the SQL analysis**:
    Set your MySQL credentials (matching `.env.example`):
    ```powershell
    $env:MYSQL_HOST="localhost"
