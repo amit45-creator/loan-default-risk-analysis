@@ -1,0 +1,370 @@
+{
+  "cleaning_stats": {
+    "raw_rows": 32581,
+    "duplicates_removed": 165,
+    "age_outliers_removed": 6,
+    "emp_length_outliers_removed": 2,
+    "cleaned_rows": 32408,
+    "missing_before": {
+      "person_age": 0,
+      "person_income": 0,
+      "person_home_ownership": 0,
+      "person_emp_length": 895,
+      "loan_intent": 0,
+      "loan_grade": 0,
+      "loan_amnt": 0,
+      "loan_int_rate": 3116,
+      "loan_status": 0,
+      "loan_percent_income": 0,
+      "cb_person_default_on_file": 0,
+      "cb_person_cred_hist_length": 0
+    },
+    "missing_after": {
+      "person_age": 0,
+      "person_income": 0,
+      "person_home_ownership": 0,
+      "person_emp_length": 0,
+      "loan_intent": 0,
+      "loan_grade": 0,
+      "loan_amnt": 0,
+      "loan_int_rate": 0,
+      "loan_status": 0,
+      "loan_percent_income": 0,
+      "cb_person_default_on_file": 0,
+      "cb_person_cred_hist_length": 0,
+      "income_bracket": 0,
+      "lti_tier": 0
+    }
+  },
+  "portfolio": {
+    "total_loans": 32408,
+    "total_defaults": 7088,
+    "default_rate_pct": 21.87,
+    "avg_loan_amnt": 9592.58,
+    "median_income": 55000.0,
+    "avg_int_rate_pct": 11.02,
+    "total_principal": 310876400,
+    "defaulted_principal": 76933675,
+    "defaulted_principal_pct": 24.75
+  },
+  "by_grade": [
+    {
+      "loan_grade": "A",
+      "total_loans": 10702,
+      "defaulted_loans": 1066,
+      "default_rate_pct": 9.96,
+      "avg_loan_amnt": 8544.63,
+      "avg_int_rate_pct": 7.34,
+      "avg_income": 66594.0,
+      "total_principal": 91444650,
+      "defaulted_principal": 10168975
+    },
+    {
+      "loan_grade": "B",
+      "total_loans": 10384,
+      "defaulted_loans": 1695,
+      "default_rate_pct": 16.32,
+      "avg_loan_amnt": 9990.65,
+      "avg_int_rate_pct": 11.0,
+      "avg_income": 66317.0,
+      "total_principal": 103742875,
+      "defaulted_principal": 19030725
+    },
+    {
+      "loan_grade": "C",
+      "total_loans": 6435,
+      "defaulted_loans": 1336,
+      "default_rate_pct": 20.76,
+      "avg_loan_amnt": 9220.94,
+      "avg_int_rate_pct": 13.47,
+      "avg_income": 64019.0,
+      "total_principal": 59336750,
+      "defaulted_principal": 13567650
+    },
+    {
+      "loan_grade": "D",
+      "total_loans": 3619,
+      "defaulted_loans": 2137,
+      "default_rate_pct": 59.05,
+      "avg_loan_amnt": 10849.09,
+      "avg_int_rate_pct": 15.36,
+      "avg_income": 63704.0,
+      "total_principal": 39262850,
+      "defaulted_principal": 22743600
+    },
+    {
+      "loan_grade": "E",
+      "total_loans": 963,
+      "defaulted_loans": 621,
+      "default_rate_pct": 64.49,
+      "avg_loan_amnt": 12919.91,
+      "avg_int_rate_pct": 16.99,
+      "avg_income": 70856.0,
+      "total_principal": 12441875,
+      "defaulted_principal": 7826925
+    },
+    {
+      "loan_grade": "F",
+      "total_loans": 241,
+      "defaulted_loans": 170,
+      "default_rate_pct": 70.54,
+      "avg_loan_amnt": 14717.32,
+      "avg_int_rate_pct": 18.6,
+      "avg_income": 77009.0,
+      "total_principal": 3546875,
+      "defaulted_principal": 2496875
+    },
+    {
+      "loan_grade": "G",
+      "total_loans": 64,
+      "defaulted_loans": 63,
+      "default_rate_pct": 98.44,
+      "avg_loan_amnt": 17195.7,
+      "avg_int_rate_pct": 20.24,
+      "avg_income": 76773.0,
+      "total_principal": 1100525,
+      "defaulted_principal": 1098925
+    }
+  ],
+  "by_income": [
+    {
+      "income_bracket": "< $30k",
+      "total_loans": 3641,
+      "defaulted_loans": 1719,
+      "default_rate_pct": 47.21,
+      "avg_loan_amnt": 5157.92,
+      "avg_int_rate_pct": 11.24,
+      "avg_income": 22309.0,
+      "total_principal": 18779975,
+      "defaulted_principal": 9996850
+    },
+    {
+      "income_bracket": "$30k - $50k",
+      "total_loans": 9585,
+      "defaulted_loans": 2704,
+      "default_rate_pct": 28.21,
+      "avg_loan_amnt": 7775.03,
+      "avg_int_rate_pct": 11.13,
+      "avg_income": 39177.0,
+      "total_principal": 74523650,
+      "defaulted_principal": 27158175
+    },
+    {
+      "income_bracket": "$50k - $75k",
+      "total_loans": 9779,
+      "defaulted_loans": 1726,
+      "default_rate_pct": 17.65,
+      "avg_loan_amnt": 9846.18,
+      "avg_int_rate_pct": 10.93,
+      "avg_income": 60570.0,
+      "total_principal": 96285750,
+      "defaulted_principal": 23788900
+    },
+    {
+      "income_bracket": "$75k - $100k",
+      "total_loans": 4856,
+      "defaulted_loans": 532,
+      "default_rate_pct": 10.96,
+      "avg_loan_amnt": 11769.76,
+      "avg_int_rate_pct": 10.8,
+      "avg_income": 84813.0,
+      "total_principal": 57153950,
+      "defaulted_principal": 8776500
+    },
+    {
+      "income_bracket": "$100k+",
+      "total_loans": 4547,
+      "defaulted_loans": 407,
+      "default_rate_pct": 8.95,
+      "avg_loan_amnt": 14104.48,
+      "avg_int_rate_pct": 11.02,
+      "avg_income": 148369.0,
+      "total_principal": 64133075,
+      "defaulted_principal": 7213250
+    }
+  ],
+  "by_purpose": [
+    {
+      "loan_intent": "DEBTCONSOLIDATION",
+      "total_loans": 5189,
+      "defaulted_loans": 1488,
+      "default_rate_pct": 28.68,
+      "avg_loan_amnt": 9605.27,
+      "avg_int_rate_pct": 11.02,
+      "avg_income": 66503.0,
+      "total_principal": 49841750,
+      "defaulted_principal": 16551650
+    },
+    {
+      "loan_intent": "MEDICAL",
+      "total_loans": 6041,
+      "defaulted_loans": 1617,
+      "default_rate_pct": 26.77,
+      "avg_loan_amnt": 9272.04,
+      "avg_int_rate_pct": 11.05,
+      "avg_income": 61483.0,
+      "total_principal": 56012375,
+      "defaulted_principal": 18124200
+    },
+    {
+      "loan_intent": "HOMEIMPROVEMENT",
+      "total_loans": 3594,
+      "defaulted_loans": 940,
+      "default_rate_pct": 26.15,
+      "avg_loan_amnt": 10362.12,
+      "avg_int_rate_pct": 11.22,
+      "avg_income": 73575.0,
+      "total_principal": 37241475,
+      "defaulted_principal": 9293875
+    },
+    {
+      "loan_intent": "PERSONAL",
+      "total_loans": 5496,
+      "defaulted_loans": 1093,
+      "default_rate_pct": 19.89,
+      "avg_loan_amnt": 9575.89,
+      "avg_int_rate_pct": 10.99,
+      "avg_income": 66743.0,
+      "total_principal": 52629100,
+      "defaulted_principal": 11455850
+    },
+    {
+      "loan_intent": "EDUCATION",
+      "total_loans": 6409,
+      "defaulted_loans": 1106,
+      "default_rate_pct": 17.26,
+      "avg_loan_amnt": 9478.89,
+      "avg_int_rate_pct": 10.97,
+      "avg_income": 64107.0,
+      "total_principal": 60750200,
+      "defaulted_principal": 12130000
+    },
+    {
+      "loan_intent": "VENTURE",
+      "total_loans": 5679,
+      "defaulted_loans": 844,
+      "default_rate_pct": 14.86,
+      "avg_loan_amnt": 9579.42,
+      "avg_int_rate_pct": 10.95,
+      "avg_income": 66373.0,
+      "total_principal": 54401500,
+      "defaulted_principal": 9378100
+    }
+  ],
+  "by_home_ownership": [
+    {
+      "person_home_ownership": "RENT",
+      "total_loans": 16373,
+      "defaulted_loans": 5176,
+      "default_rate_pct": 31.61,
+      "avg_loan_amnt": 8863.57,
+      "avg_int_rate_pct": 11.46,
+      "avg_income": 55006.0,
+      "total_principal": 145123250,
+      "defaulted_principal": 55725825
+    },
+    {
+      "person_home_ownership": "OTHER",
+      "total_loans": 106,
+      "defaulted_loans": 33,
+      "default_rate_pct": 31.13,
+      "avg_loan_amnt": 11028.07,
+      "avg_int_rate_pct": 12.13,
+      "avg_income": 76561.0,
+      "total_principal": 1168975,
+      "defaulted_principal": 442075
+    },
+    {
+      "person_home_ownership": "MORTGAGE",
+      "total_loans": 13366,
+      "defaulted_loans": 1687,
+      "default_rate_pct": 12.62,
+      "avg_loan_amnt": 10581.89,
+      "avg_int_rate_pct": 10.5,
+      "avg_income": 80691.0,
+      "total_principal": 141437475,
+      "defaulted_principal": 19472350
+    },
+    {
+      "person_home_ownership": "OWN",
+      "total_loans": 2563,
+      "defaulted_loans": 192,
+      "default_rate_pct": 7.49,
+      "avg_loan_amnt": 9031.1,
+      "avg_int_rate_pct": 10.87,
+      "avg_income": 57859.0,
+      "total_principal": 23146700,
+      "defaulted_principal": 1293425
+    }
+  ],
+  "by_prior_default": [
+    {
+      "cb_person_default_on_file": "Y",
+      "total_loans": 5729,
+      "defaulted_loans": 2169,
+      "default_rate_pct": 37.86,
+      "avg_loan_amnt": 10126.3,
+      "avg_int_rate_pct": 14.51,
+      "avg_income": 65609.0,
+      "total_principal": 58013600,
+      "defaulted_principal": 23630325
+    },
+    {
+      "cb_person_default_on_file": "N",
+      "total_loans": 26679,
+      "defaulted_loans": 4919,
+      "default_rate_pct": 18.44,
+      "avg_loan_amnt": 9477.97,
+      "avg_int_rate_pct": 10.27,
+      "avg_income": 65957.0,
+      "total_principal": 252862800,
+      "defaulted_principal": 53303350
+    }
+  ],
+  "by_lti_tier": [
+    {
+      "lti_tier": "< 10%",
+      "total_loans": 8904,
+      "defaulted_loans": 1032,
+      "default_rate_pct": 11.59,
+      "avg_loan_amnt": 4971.1,
+      "avg_int_rate_pct": 10.55,
+      "avg_income": 87144.0,
+      "total_principal": 44262675,
+      "defaulted_principal": 4489225
+    },
+    {
+      "lti_tier": "10% - 20%",
+      "total_loans": 12455,
+      "defaulted_loans": 1836,
+      "default_rate_pct": 14.74,
+      "avg_loan_amnt": 9185.18,
+      "avg_int_rate_pct": 10.89,
+      "avg_income": 65733.0,
+      "total_principal": 114401450,
+      "defaulted_principal": 14769250
+    },
+    {
+      "lti_tier": "20% - 30%",
+      "total_loans": 6783,
+      "defaulted_loans": 1423,
+      "default_rate_pct": 20.98,
+      "avg_loan_amnt": 12653.71,
+      "avg_int_rate_pct": 11.47,
+      "avg_income": 53323.0,
+      "total_principal": 85830100,
+      "defaulted_principal": 16180050
+    },
+    {
+      "lti_tier": "30%+",
+      "total_loans": 4266,
+      "defaulted_loans": 2797,
+      "default_rate_pct": 65.56,
+      "avg_loan_amnt": 15560.75,
+      "avg_int_rate_pct": 11.65,
+      "avg_income": 42012.0,
+      "total_principal": 66382175,
+      "defaulted_principal": 41495150
+    }
+  ]
+}
